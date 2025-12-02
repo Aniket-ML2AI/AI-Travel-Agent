@@ -1,0 +1,25 @@
+Metadata-Version: 2.1
+Name: AI_travel_planner
+Version: 0.1
+Author: Aniket Phadnis
+Author-email: aniketphadnis6@gmail.com
+Requires-Dist: pip
+Requires-Dist: langchain
+Requires-Dist: langchain-community
+Requires-Dist: langchain-experimental
+Requires-Dist: fastapi
+Requires-Dist: python-dotenv
+Requires-Dist: streamlit
+Requires-Dist: uvicorn
+Requires-Dist: pydantic
+Requires-Dist: httpx
+Requires-Dist: requests
+Requires-Dist: langchain-openai
+Requires-Dist: langchain-groq
+Requires-Dist: typing
+Requires-Dist: langchain-core
+Requires-Dist: typing-extensions
+Requires-Dist: ipykernel
+Requires-Dist: PyYAML
+Requires-Dist: langchain_tavily
+Requires-Dist: langgraph
